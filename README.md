@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Abdullah Dawoud, AI Engineer and Computer Engineer">
+  <img src="assets/hero.png" width="100%" alt="Abdullah Dawoud, AI Engineer">
 </p>
 
 # Hi, I'm Abdullah 👋
 
-**AI Engineer · Computer Engineer**
+**AI Engineer**
 
 I am obsessed with AI agents and with automating anything I have to do twice. I build the tools that let agents work as a team: shared memory, safe tools, and a way to check what they really did.
 
