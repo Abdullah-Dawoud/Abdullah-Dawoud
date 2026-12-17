@@ -4,7 +4,7 @@
 
 # Hi, I'm Abdullah 👋
 
-🤖 **AI engineer** · 💻 **Computer engineer** · ⚙️ **Automation addict**
+**AI Engineer · Computer Engineer**
 
 I am obsessed with AI agents and with automating anything I have to do twice. I build the tools that let agents work as a team: shared memory, safe tools, and a way to check what they really did.
 
