@@ -36,6 +36,21 @@ I am obsessed with AI agents and with automating anything I have to do twice. I 
 [![Release](https://img.shields.io/github/v/release/Abdullah-Dawoud/T-Rex?style=flat-square)](https://github.com/Abdullah-Dawoud/T-Rex/releases)
 [![License](https://img.shields.io/github/license/Abdullah-Dawoud/T-Rex?style=flat-square)](https://github.com/Abdullah-Dawoud/T-Rex/blob/main/LICENSE)
 
+## 🎓 Graduation project: Agent System
+
+**[Agent System](https://github.com/Local-AI-Agent-Assisstant/Agent-System)** is a fully local, privacy-first AI assistant with voice, vision and deep system control. It runs on your own machine and sends nothing to the cloud.
+
+- 🧠 **Local LLMs** through Ollama, with streaming answers and deep thinking.
+- 🎙️ **Full voice pipeline:** real-time speech to text with Whisper, voice activity detection, and neural text to speech.
+- 🖥️ **System control:** launch apps, run commands, automate the desktop and manage files in a safe sandbox.
+- 🔌 **Python MCP server** with custom tools, and a **React + Electron** app on top.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Electron](https://img.shields.io/badge/-Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+[![Stars](https://img.shields.io/github/stars/Local-AI-Agent-Assisstant/Agent-System?style=flat-square&logo=github)](https://github.com/Local-AI-Agent-Assisstant/Agent-System/stargazers)
+
 ## 🛠️ What I build
 
 | Project | What it is |
@@ -43,7 +58,7 @@ I am obsessed with AI agents and with automating anything I have to do twice. I 
 | **[T-Rex](https://github.com/Abdullah-Dawoud/T-Rex)** | A team of AI agents on your computer, with shared memory and smart token spending. |
 | **[PMC](https://github.com/Abdullah-Dawoud/PMC)** | Long-term project memory for coding assistants: decisions, lessons, why-notes and conventions, served over MCP and a CLI. |
 | **[reuse](https://github.com/Abdullah-Dawoud/reuse)** | A skill for coding agents that finds open source GitHub projects, turns them into small blocks and extracts the parts a project needs. |
-| **[Antigravity-with-Autodesk](https://github.com/Abdullah-Dawoud/Antigravity-with-Autodesk)** | Connecting Antigravity to Autodesk tools. |
+| **[Agent System](https://github.com/Local-AI-Agent-Assisstant/Agent-System)** | My graduation project: a fully local AI assistant with voice, vision and system control. |
 
 ## 🌱 Currently
 
@@ -61,8 +76,6 @@ I am obsessed with AI agents and with automating anything I have to do twice. I 
 ## 🗂️ Earlier work
 
 - **[5awaga-app](https://github.com/Abdullah-Dawoud/5awaga-app)** · Next.js and TypeScript app
-- **[Emmar_MERN](https://github.com/Abdullah-Dawoud/Emmar_MERN)** · MERN stack project
-- **[OldVersion-MCP-Server](https://github.com/Abdullah-Dawoud/OldVersion-MCP-Server)** · an earlier MCP server
 
 ## 📫 Let's connect
 
