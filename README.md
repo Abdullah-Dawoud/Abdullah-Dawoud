@@ -82,6 +82,8 @@ I am obsessed with AI agents and with automating anything I have to do twice. I 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdalla-dawoud-29b05b245)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdullah-Dawoud)
 
+📫 Email: abdullah.ibrahim.daw@gmail.com
+
 Building something with AI agents? I would love to hear about it. If T-Rex is useful to you, a ⭐ on the repo means a lot.
 
 <p align="center"><sub>Built with agents, checked by hand. 🦖</sub></p>
