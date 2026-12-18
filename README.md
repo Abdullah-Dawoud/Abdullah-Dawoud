@@ -62,9 +62,9 @@ I am obsessed with AI agents and with automating anything I have to do twice. I 
 
 ## 🌱 Currently
 
-- Shipping T-Rex releases continuously, and growing its library of skills and MCP servers.
-- Making agents cheaper to run: routing work by confidence and quota.
-- Exploring how agents can share one memory across tools and vendors.
+- Building tools around AI agents: orchestration, memory, skills and MCP servers.
+- Exploring local, privacy-first AI that runs on your own machine.
+- Automating anything I have to do twice.
 
 ## 🧭 How I work
 
